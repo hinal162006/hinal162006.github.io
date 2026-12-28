@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hinal Modha — Web Developer</title>
+<meta name="description" content="Portfolio of Hinal Modha, web developer.">
+<style>
+:root{--bg:#f1eee8;--ink:#14130f;--muted:#6b665d;--line:#d6d0c4;--accent:#d9481f;--card:#faf8f4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1100px,100% - 40px);margin:auto}
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:5;background:var(--ink);color:var(--bg);border-radius:99px;padding:8px 10px 8px 22px;display:flex;gap:22px;align-items:center;white-space:nowrap;font-size:14px;border:1px solid #57534a}
+nav b{font-size:16px}
+nav .cta{background:var(--accent);color:#fff;border-radius:99px;padding:7px 16px}
+header{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 20px 60px}
+h1{font-size:clamp(52px,12vw,160px);line-height:.92;letter-spacing:-.045em;text-transform:uppercase}
+h1 span{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+header p{max-width:520px;margin:30px auto;color:var(--muted)}
+.btn{display:inline-block;border:1.5px solid var(--ink);border-radius:99px;padding:12px 26px;margin:5px;font:600 15px/1.4 inherit;font-family:inherit;cursor:pointer;background:transparent;color:inherit}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+section{padding:100px 0}
+h2{font-size:clamp(34px,6vw,68px);letter-spacing:-.035em;line-height:1;margin-bottom:44px}
+.about{font-size:clamp(22px,3vw,34px);line-height:1.4;max-width:900px}
+.row{display:grid;grid-template-columns:70px 1fr 1fr;gap:20px;padding:30px 0;border-top:1px solid var(--line)}
+.row h3{font-size:26px}.row .n{color:var(--accent);font-weight:700}
+.row ul{list-style:none;color:var(--muted)}
+.dark{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.thumb{aspect-ratio:4/3;border-radius:18px;display:grid;place-items:center;font-size:64px;font-weight:800;color:#fff;margin-bottom:14px;transition:transform .35s}
+article:hover .thumb{transform:scale(.97)}
+article p{color:#aaa497}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags i{font-style:normal;font-size:13px;border:1px solid #47443c;border-radius:99px;padding:3px 12px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:10px 22px}
+form{display:grid;gap:14px;max-width:620px}
+input,textarea{width:100%;font:inherit;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+form .btn{justify-self:start;margin:0}
+footer{border-top:1px solid var(--line);padding:40px 0 0;text-align:center;color:var(--muted)}
+footer div.big{font-size:clamp(60px,19vw,270px);font-weight:900;line-height:.8;letter-spacing:-.05em;color:var(--ink);margin-top:30px}
+.reveal{opacity:0;transform:translateY(30px);transition:.7s}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:700px){
+  .grid{grid-template-columns:1fr}
+  .row{grid-template-columns:44px 1fr}.row ul{grid-column:2}
+  nav{gap:14px}nav .hide{display:none}
+  section{padding:70px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <b>Hinal</b>
+  <a class="hide" href="#about">About</a>
+  <a class="hide" href="#services">Services</a>
+  <a href="#work">Work</a>
+  <a class="cta" href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Web<span>Developer</span></h1>
+  <p>Hi, I'm Hinal Modha. I build fast, responsive websites and web apps that are easy to use.</p>
+  <div><a class="btn solid" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+</header>
+
+<main>
+<section id="about"><div class="wrap reveal">
+  <h2>Hello!</h2>
+  <p class="about">I turn ideas and business needs into clean, reliable websites. I care about clear layouts, quick loading and code that is easy to maintain.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2 class="reveal">Services</h2>
+  <div class="row reveal"><span class="n">01</span><h3>Front-end</h3><ul><li>Responsive websites</li><li>HTML, CSS, JavaScript</li><li>React interfaces</li></ul></div>
+  <div class="row reveal"><span class="n">02</span><h3>Back-end</h3><ul><li>REST APIs</li><li>Node.js, Python and PHP</li><li>Login and admin panels</li></ul></div>
+  <div class="row reveal"><span class="n">03</span><h3>Launch and care</h3><ul><li>Deployment</li><li>Speed and SEO basics</li><li>Fixes and updates</li></ul></div>
+</div></section>
+
+<section id="work" class="dark"><div class="wrap">
+  <h2 class="reveal">Selected work</h2>
+  <div class="grid">
+    <article class="reveal"><div class="thumb" style="background:#7c2d12" aria-hidden="true">MS</div><h3>Marigold Studio</h3><p>Demo salon website with services, gallery and an enquiry form.</p><div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div><p><a href="https://hinal162006.github.io/marigold-studio/">Live site &#8599;</a> &nbsp; <a href="https://github.com/hinal162006/marigold-studio">Code &#8599;</a></p></article>
+    <article class="reveal"><div class="thumb" style="background:#0f7a54" aria-hidden="true">PL</div><h3>Paisa Log</h3><p>Expense tracker with monthly budget and category breakdown.</p><div class="tags"><i>React</i><i>JavaScript</i></div><p><a href="https://hinal162006.github.io/paisa-log/">Live site &#8599;</a> &nbsp; <a href="https://github.com/hinal162006/paisa-log">Code &#8599;</a></p></article>
+    <article class="reveal"><div class="thumb" style="background:#a4461d" aria-hidden="true">E&amp;O</div><h3>Ember &amp; Oat</h3><p>Cafe menu with online ordering, order status and a kitchen screen.</p><div class="tags"><i>Node.js</i><i>SQLite</i></div><p><a href="https://github.com/hinal162006/ember-and-oat">Code &#8599;</a></p></article>
+    <article class="reveal"><div class="thumb" style="background:#1f6f5c" aria-hidden="true">BW</div><h3>Bookwell</h3><p>Appointment booking that blocks double-booking, with a staff panel.</p><div class="tags"><i>Node.js</i><i>SQLite</i></div><p><a href="https://github.com/hinal162006/bookwell">Code &#8599;</a></p></article>
+    <article class="reveal"><div class="thumb" style="background:#3b4a9c" aria-hidden="true">LL</div><h3>LeadLoop</h3><p>Sales lead tracker with pipeline stats, search and CSV export.</p><div class="tags"><i>Node.js</i><i>SQLite</i></div><p><a href="https://github.com/hinal162006/leadloop">Code &#8599;</a></p></article>
+    <article class="reveal"><div class="thumb" style="background:#a3201f" aria-hidden="true">BB</div><h3>Blood Bank Management System</h3><p>Donor screening, lab testing, inventory and issue of blood units, with role-based access and an audit log.</p><div class="tags"><i>Python</i><i>Flask</i><i>SQLite</i></div><p><a href="https://github.com/hinal162006/blood-bank">Code &#8599;</a></p></article>
+  </div>
+</div></section>
+
+<section><div class="wrap reveal">
+  <h2>Toolkit</h2>
+  <div class="skills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind</span><span>Node.js</span><span>Express.js</span><span>Python</span><span>Flask</span><span>PHP</span><span>MySQL</span><span>MongoDB</span><span>SQLite</span><span>Git</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+  <h2>Let's talk.</h2>
+  <form id="form">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="message" rows="5" placeholder="Your project" aria-label="Your project" required></textarea>
+    <button class="btn solid" type="submit">Send message</button>
+  </form>
+</div></section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Hinal Modha</p>
+  <div class="big" aria-hidden="true">HINAL</div>
+</footer>
+
+<script>
+// Put your email here. The form opens the visitor's mail app addressed to it.
+const EMAIL = "you@example.com";
+
+document.getElementById("year").textContent = new Date().getFullYear();
+// Until a real email is set above, show a GitHub link instead of a form that can't reach you.
+if (EMAIL === "you@example.com") document.getElementById("form").outerHTML = '<a class="btn solid" href="https://github.com/hinal162006">Find me on GitHub</a>';
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Project enquiry from " + d.get("name"))}&body=${encodeURIComponent(d.get("message") + "\n\nReply to: " + d.get("email"))}`;
+});
+const io = new IntersectionObserver(es => es.forEach(x => x.isIntersecting && x.target.classList.add("on")), {threshold: .12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
