@@ -123,7 +123,7 @@ const EMAIL = "you@example.com";
 document.getElementById("year").textContent = new Date().getFullYear();
 // Until a real email is set above, show a GitHub link instead of a form that can't reach you.
 if (EMAIL === "you@example.com") document.getElementById("form").outerHTML = '<a class="btn solid" href="https://github.com/hinal162006">Find me on GitHub</a>';
-document.getElementById("form").addEventListener("submit", e => {
+document.getElementById("form")?.addEventListener("submit", e => {
   e.preventDefault();
   const d = new FormData(e.target);
   location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Project enquiry from " + d.get("name"))}&body=${encodeURIComponent(d.get("message") + "\n\nReply to: " + d.get("email"))}`;
